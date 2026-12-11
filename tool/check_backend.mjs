@@ -5,6 +5,12 @@ import { readFile } from 'node:fs/promises';
 const config = JSON.parse(await readFile(
   new URL('../assets/config/project.json', import.meta.url), 'utf8',
 ));
+config.supabaseUrl = process.env.SUPABASE_URL || config.supabaseUrl;
+config.publishableKey = process.env.SUPABASE_PUBLISHABLE_KEY || config.publishableKey;
+if (!config.supabaseUrl || !config.publishableKey) {
+  console.error('Set SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY in your local environment before running this check.');
+  process.exit(1);
+}
 const tables = ['profiles', 'products', 'inventory_movements', 'sales',
   'sale_items', 'returns', 'deliveries', 'suppliers', 'categories', 'audit_logs'];
 // limit=0 validates the relation without retrieving any business records.

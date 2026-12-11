@@ -56,3 +56,9 @@ web_app/.env*
 artifacts/*.apk
 web_app/test-results/
 web_app/playwright-report/
+
+# Private local environment and Flutter --dart-define-from-file settings
+.env
+.env.*
+!.env.example
+supabase.local.json

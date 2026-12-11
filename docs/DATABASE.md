@@ -1,8 +1,10 @@
 # Existing Supabase backend
 
-The public project settings provided for this app are stored in
-`assets/config/project.json`. Only a publishable/anon key belongs here. The
-native host rejects secret and service-role keys. User passwords are entered
+`assets/config/project.json` is an empty connection template with no API key.
+Enter the project URL and public publishable/anon key in the app's connection
+screen on first launch. The native host rejects secret and service-role keys.
+Keep real keys out of committed configuration and documentation.
+User passwords are entered
 into the original Supabase sign-in form; they are not embedded in the app.
 
 ## What the repository actually contains
