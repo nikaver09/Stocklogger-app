@@ -6,6 +6,18 @@ through a mobile interface with an interactive 3D warehouse view.
 
 Based on [nikaver09/Stock-logger](https://github.com/nikaver09/Stock-logger).
 
+<!--
+After saving the two screenshots to docs/images/, remove this comment's
+opening and closing markers to display them.
+
+## App screenshots
+
+<p>
+  <img src="docs/images/sign-in.png" alt="StockLogger sign-in screen" width="280">
+  <img src="docs/images/dashboard.png" alt="StockLogger 3D warehouse dashboard" width="280">
+</p>
+-->
+
 ## Main features
 
 - **Inventory:** manage products, track stock-in and stock-out, and identify low stock.
