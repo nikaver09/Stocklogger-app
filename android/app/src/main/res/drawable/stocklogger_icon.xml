@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector port of web_app/public/favicon.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="32" android:viewportHeight="32">
+    <path android:fillColor="#999999" android:pathData="M0,0h32v32h-32z" />
+    <path android:pathData="M16,6.5L24.5,11.2L16,16L7.5,11.2Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="8" android:startY="7" android:endX="24" android:endY="15"
+                android:startColor="#333338" android:endColor="#1f1f23" android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M7.5,11.2L16,16V25.5L7.5,20.7Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="7" android:startY="11" android:endX="16" android:endY="25"
+                android:startColor="#17171a" android:endColor="#0d0d0f" android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M24.5,11.2L16,16V25.5L24.5,20.7Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="16" android:startY="16" android:endX="25" android:endY="25"
+                android:startColor="#212126" android:endColor="#121214" android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M16,6.5L24.5,11.2V20.7L16,25.5L7.5,20.7V11.2Z"
+        android:strokeColor="#000000" android:strokeWidth="1.3" android:strokeLineJoin="round" />
+    <path android:pathData="M16,16V25.5" android:strokeColor="#000000"
+        android:strokeWidth="1.1" android:strokeLineCap="round" />
+    <path android:pathData="M7.5,11.2L16,16L24.5,11.2" android:strokeColor="#ffffff"
+        android:strokeAlpha="0.45" android:strokeWidth="0.8" />
+    <path android:pathData="M13.5,12L16,10.5L18.5,12M16,10.5V13.8"
+        android:strokeColor="#ffffff" android:strokeWidth="1.3"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
