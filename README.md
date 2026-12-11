@@ -6,17 +6,13 @@ through a mobile interface with an interactive 3D warehouse view.
 
 Based on [nikaver09/Stock-logger](https://github.com/nikaver09/Stock-logger).
 
-<!--
-After saving the two screenshots to docs/images/, remove this comment's
-opening and closing markers to display them.
-
-## App screenshots
+## App screenshot
 
 <p>
-  <img src="docs/images/sign-in.png" alt="StockLogger sign-in screen" width="280">
-  <img src="docs/images/dashboard.png" alt="StockLogger 3D warehouse dashboard" width="280">
+  <img src="docs/images/point-of-sale.png" alt="StockLogger mobile point-of-sale screen with product catalog and navigation" width="320">
 </p>
--->
+
+Point-of-sale preview using sample test data.
 
 ## Main features
 
